@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма обратной связи</title>
+</head>
+<body>
+    <h1>Форма обратной связи</h1>
+
+
+    <form action="#" method="post">
+        <!-- Текстовое поле для имени (обязательное) -->
+        <div>
+            <label for="username">Имя *:</label>
+            <input type="text" id="username" name="username" required>
+        </div>
+
+        <!-- Поле для email с валидацией формата -->
+        <div>
+            <label for="email">Email *:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <!-- Группа переключателей для выбора пола -->
+        <div>
+            <p>Пол *:</p>
+            <label>
+                <input type="radio" name="gender" value="male" id="male">
+                Мужской
+            </label>
+            <label>
+                <input type="radio" name="gender" value="female" id="female">
+                Женский
+            </label>
+            <label>
+                <input type="radio" name="gender" value="other" id="other">
+                Другой
+            </label>
+        </div>
+
+        <!-- Флажок согласия с условиями (обязательный) -->
+        <div>
+            <label>
+                <input type="checkbox" name="agreement" id="agreement" required>
+                Я согласен с условиями использования *
+            </label>
+        </div>
+
+        <!-- Раскрывающийся список для выбора страны -->
+        <div>
+            <label for="country">Страна проживания:</label>
+            <select id="country" name="country">
+                <option value="">Выберите страну</option>
+                <option value="russia">Россия</option>
+                <option value="ukraine">Украина</option>
+                <option value="belarus">Беларусь</option>
+                <option value="kazakhstan">Казахстан</option>
+            </select>
+        </div>
+
+        <!-- Кнопка отправки формы -->
+        <button type="submit">Отправить обратную связь</button>
+    </form>
+</body>
+</html>
